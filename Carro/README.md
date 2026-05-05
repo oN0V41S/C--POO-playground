@@ -1,4 +1,5 @@
 # Projeto: C-POO-playground
+[Read this in English](README.en.md)
 
 Este é um projeto educacional desenvolvido para praticar conceitos fundamentais de **Programação Orientada a Objetos (POO)** em C#.
 
