@@ -1,0 +1,15 @@
+/workspaces/C-POO-playground/Carro/bin/Debug/net10.0/Carro
+/workspaces/C-POO-playground/Carro/bin/Debug/net10.0/Carro.deps.json
+/workspaces/C-POO-playground/Carro/bin/Debug/net10.0/Carro.runtimeconfig.json
+/workspaces/C-POO-playground/Carro/bin/Debug/net10.0/Carro.dll
+/workspaces/C-POO-playground/Carro/bin/Debug/net10.0/Carro.pdb
+/workspaces/C-POO-playground/Carro/obj/Debug/net10.0/Carro.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/C-POO-playground/Carro/obj/Debug/net10.0/Carro.AssemblyInfoInputs.cache
+/workspaces/C-POO-playground/Carro/obj/Debug/net10.0/Carro.AssemblyInfo.cs
+/workspaces/C-POO-playground/Carro/obj/Debug/net10.0/Carro.csproj.CoreCompileInputs.cache
+/workspaces/C-POO-playground/Carro/obj/Debug/net10.0/Carro.sourcelink.json
+/workspaces/C-POO-playground/Carro/obj/Debug/net10.0/Carro.dll
+/workspaces/C-POO-playground/Carro/obj/Debug/net10.0/refint/Carro.dll
+/workspaces/C-POO-playground/Carro/obj/Debug/net10.0/Carro.pdb
+/workspaces/C-POO-playground/Carro/obj/Debug/net10.0/Carro.genruntimeconfig.cache
+/workspaces/C-POO-playground/Carro/obj/Debug/net10.0/ref/Carro.dll
